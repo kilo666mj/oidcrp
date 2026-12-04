@@ -3,7 +3,7 @@ module go.michaelspost.com/oidcrp
 go 1.26.5
 
 require (
-	github.com/coreos/go-oidc/v3 v3.21.0
+	github.com/coreos/go-oidc/v3 v3.22.0
 	golang.org/x/oauth2 v0.38.0
 )
 
